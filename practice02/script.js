@@ -3,7 +3,7 @@ Vue.createApp({
   data() {
     return {
       // ゲーム開始状態
-      gameStarted: false,
+      gameStarted: true,
 
       // ペアごとの画像データ
       cardImages: [
